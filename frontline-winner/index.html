@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Frontline Winner – Craps Practice Game and Simulator | Roboschnoz Gaming</title>
+<meta name="description" content="Frontline Winner is a craps practice game for adults. Play every bet at a realistic table, learn with 27 short lessons, get coaching on your next move, and run a simulator. Practice only, no real money.">
+<link rel="canonical" href="https://roboschnozgaming.github.io/frontline-winner/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#06100c">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Roboschnoz Gaming">
+<meta property="og:url" content="https://roboschnozgaming.github.io/frontline-winner/">
+<meta property="og:title" content="Frontline Winner – Craps Practice Game and Simulator">
+<meta property="og:description" content="Learn the odds. Practice every bet with a coach. No real money, ever.">
+<meta property="og:image" content="https://roboschnozgaming.github.io/frontline-winner/assets/feature-graphic-1024x500.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="Frontline Winner – craps practice and simulator">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Frontline Winner – Craps Practice Game and Simulator">
+<meta name="twitter:description" content="Practice every craps bet with a coach and a simulator. No real money, ever.">
+<meta name="twitter:image" content="https://roboschnozgaming.github.io/frontline-winner/assets/feature-graphic-1024x500.jpg">
+<link rel="icon" type="image/png" href="assets/app-icon-512.png">
+<link rel="apple-touch-icon" href="assets/app-icon-512.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Frontline Winner",
+  "description": "A craps practice game for adults: every bet at a realistic table, step-by-step lessons, a coach, and a strategy simulator. Practice only, no real money.",
+  "url": "https://roboschnozgaming.github.io/frontline-winner/",
+  "image": "https://roboschnozgaming.github.io/frontline-winner/assets/feature-graphic-1024x500.jpg",
+  "genre": ["Casino", "Educational", "Simulation"],
+  "applicationCategory": "Game",
+  "playMode": "SinglePlayer",
+  "featureList": ["Every craps bet at a realistic table", "27 short lessons played on the real table", "A coach that suggests your next move", "A simulator that runs strategies over thousands of sessions", "Fair-dice proof you can check yourself", "Practice only: no real money"],
+  "publisher": { "@type": "Organization", "name": "Roboschnoz Gaming", "url": "https://roboschnozgaming.github.io/" },
+  "author": { "@type": "Organization", "name": "Roboschnoz Gaming", "url": "https://roboschnozgaming.github.io/" },
+  "inLanguage": "en",
+  "contentRating": "Adults 18+"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Can I win or lose real money in Frontline Winner?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Chips have no cash value, there is no real-money gambling, and there is no way to win prizes. It is a practice game." } },
+    { "@type": "Question", "name": "Is Frontline Winner free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The game is free with a banner ad and a short video before a rebuy. One-time purchases remove ads, or remove ads and unlock unlimited simulator runs. The simulator gives everyone one free run a week." } },
+    { "@type": "Question", "name": "Who is it for?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Adults 18 and over who want to learn craps or test strategies. If gambling is a problem for you or someone you know, call 1-800-GAMBLER." } },
+    { "@type": "Question", "name": "Where is my progress saved?",
+      "acceptedAnswer": { "@type": "Answer", "text": "On your device. There is no account to create." } }
+  ]
+}
+</script>
+<style>
+:root{
+  --bg:#06100c; --bg2:#0a1a12; --panel:#0c1f16; --line:#2b4a38;
+  --text:#c9d6c8; --title:#f6e9c0; --gold:#e6b85a; --gold2:#b8862e; --felt:#0f3b27; --muted:#86a08f;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
+a{color:var(--gold)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.top{font-size:13px;padding:16px 0 0}
+.top a{margin-right:14px;color:var(--muted)}
+
+/* hero */
+.hero{position:relative;text-align:center;overflow:hidden;padding:48px 0 44px;
+  background:radial-gradient(700px 380px at 50% 0%,rgba(230,184,90,.16),transparent 70%),radial-gradient(560px 320px at 12% 22%,rgba(30,120,70,.28),transparent 70%),linear-gradient(var(--bg),var(--bg2));
+  border-bottom:1px solid var(--line)}
+.hero .wrap{position:relative;z-index:1}
+.icon{width:104px;height:104px;border-radius:24px;border:1px solid var(--line);box-shadow:0 0 0 6px rgba(230,184,90,.07),0 0 44px rgba(230,184,90,.28)}
+h1{margin:20px 0 6px;font-family:Georgia,"Times New Roman",serif;font-weight:700;font-style:italic;text-transform:uppercase;
+  font-size:clamp(2.2rem,9vw,4.8rem);line-height:1;letter-spacing:.04em;text-wrap:balance;
+  background:linear-gradient(105deg,#fff3cf 0%,#e6b85a 40%,#f6e9c0 58%,#c8963a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 22px rgba(230,184,90,.25))}
+.tag{color:var(--gold);font-size:.95rem;letter-spacing:.3em;text-transform:uppercase;margin:0 0 16px}
+.pitch{margin:0 auto 24px;max-width:34em;font-size:1.08rem}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:0 0 12px}
+.btn{display:inline-block;padding:13px 22px;border-radius:12px;text-decoration:none;font-weight:700;border:1px solid transparent;transition:transform .15s,box-shadow .15s,border-color .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-play{background:linear-gradient(135deg,#b8862e,#e6b85a);color:#1b1305;box-shadow:0 6px 26px rgba(230,184,90,.25)}
+.btn-alt{background:var(--panel);color:var(--title);border-color:var(--line)}
+.btn-soon{background:transparent;color:var(--muted);border-color:var(--line);cursor:default}
+.btn-soon:hover{transform:none}
+.hero-shot{max-width:300px;margin:28px auto 0}
+.hero-shot img{width:100%;height:auto;border-radius:26px;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.6),0 0 50px rgba(30,120,70,.3);display:block}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding:26px 0}
+.stat{text-align:center;padding:14px 8px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.stat b{display:block;font-size:1.8rem;color:var(--title);line-height:1.1}
+.stat span{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+@media(max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}.tag{letter-spacing:.16em;font-size:.85rem}.hero{padding-top:32px}}
+
+section{padding:34px 0}
+h2{color:var(--title);font-size:1.5rem;margin:0 0 6px}
+.sub{color:var(--muted);margin:0 0 22px}
+.about{max-width:44em}
+.about p{margin:0 0 12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
+.fcard{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px;transition:transform .2s,border-color .2s,box-shadow .2s}
+.fcard:hover{transform:translateY(-4px);border-color:rgba(230,184,90,.5);box-shadow:0 10px 30px rgba(230,184,90,.1)}
+.fcard svg{width:34px;height:34px;stroke:var(--gold);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;margin-bottom:10px}
+.fcard h3{margin:0 0 4px;color:var(--title);font-size:1.05rem}
+.fcard p{margin:0;font-size:.95rem}
+.phones{display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:0 0 6px}
+.phones figure{margin:0;text-align:center;flex:0 1 calc(33.333% - 11px);min-width:0}
+.phones img{width:100%;height:auto;border-radius:22px;border:1px solid var(--line);box-shadow:0 14px 40px rgba(0,0,0,.5);display:block}
+.phones figcaption{margin-top:10px;font-size:.88rem;color:var(--muted)}
+.phones.four figure{flex:0 1 calc(25% - 12px)}
+@media(max-width:900px){.phones.four figure{flex:0 1 calc(50% - 8px)}}
+@media(max-width:640px){.phones figure,.phones.four figure{flex:0 1 100%;max-width:340px}}
+.facts{margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px}
+.facts div{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px}
+.facts dt{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 2px}
+.facts dd{margin:0;color:var(--title)}
+details{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin:10px 0}
+summary{cursor:pointer;list-style:none;padding:14px 18px;color:var(--title);font-weight:600;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:18px;color:var(--gold);font-size:1.3rem;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{margin:0;padding:0 18px 16px}
+.fair{border:1px solid var(--line);border-radius:16px;padding:20px;background:linear-gradient(135deg,rgba(230,184,90,.07),rgba(30,120,70,.1))}
+.fair p{margin:0 0 8px}.fair p:last-child{margin:0}
+.cta{text-align:center}
+.cta .feature{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block;margin:0 auto 18px}
+footer{margin:30px 0 0;padding:26px 20px 50px;text-align:center;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line)}
+footer p{margin:6px 0}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s ease,transform .6s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav class="top" style="text-align:left"><a href="../">Roboschnoz Gaming</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+    <p style="margin:26px 0 0"><img class="icon" src="assets/app-icon-512.png" alt="Frontline Winner app icon" width="104" height="104"></p>
+    <h1>Frontline Winner</h1>
+    <p class="tag">Learn the odds &middot; Practice every bet</p>
+    <p class="pitch">A craps practice game for adults. Play every bet at a realistic table, learn with step-by-step lessons, get coaching on your next move, and run the simulator to see how strategies really perform. No real money, ever.</p>
+    <div class="btns">
+      <span class="btn btn-soon">Coming soon to iPhone and Android</span>
+      <a class="btn btn-alt" href="support.html">Support</a>
+    </div>
+    <div class="hero-shot"><img src="assets/shot-play.jpg" alt="Frontline Winner craps table with a point of 6 established, Pass Line with odds, place bets and a come bet with odds" width="600" height="1304"></div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="stats rv">
+    <div class="stat"><b>27</b><span>Short lessons</span></div>
+    <div class="stat"><b>1,000</b><span>Sessions per sim run</span></div>
+    <div class="stat"><b>$0</b><span>Real money</span></div>
+    <div class="stat"><b>18+</b><span>Adults only</span></div>
+  </div>
+
+  <section class="rv">
+    <h2>About the game</h2>
+    <div class="about">
+      <p>Frontline Winner is a craps practice game for adults. Play every bet at a realistic table: pass, come, odds, place, hardways, props, even crapless. Short lessons are played on the real table with practice chips, one idea at a time, and never touch your session.</p>
+      <p>When you want to know how a strategy really performs, run the simulator over thousands of sessions and look at the results. A fair-dice proof lets you check the rolls yourself.</p>
+      <p>It is practice only: chips have no cash value, there is no real-money gambling, and there is no way to win prizes.</p>
+    </div>
+  </section>
+
+  <section class="rv">
+    <h2>Quick facts</h2>
+    <dl class="facts">
+      <div><dt>Game</dt><dd>Frontline Winner</dd></div>
+      <div><dt>Genre</dt><dd>Craps practice, learning and simulation</dd></div>
+      <div><dt>Platform</dt><dd>iPhone and Android (coming soon)</dd></div>
+      <div><dt>Price</dt><dd>Free with a banner ad. One-time purchases remove ads or unlock unlimited simulator runs.</dd></div>
+      <div><dt>Real money</dt><dd>None. Chips have no cash value and there are no prizes.</dd></div>
+      <div><dt>Lessons</dt><dd>27 short lessons</dd></div>
+      <div><dt>Audience</dt><dd>Adults 18 and over</dd></div>
+      <div><dt>Developer</dt><dd>Roboschnoz Gaming</dd></div>
+    </dl>
+  </section>
+
+  <section class="rv">
+    <h2>What you can do</h2>
+    <p class="sub">Four ways to get better at craps.</p>
+    <div class="cards">
+      <div class="fcard"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8" cy="8" r="1"/><circle cx="16" cy="8" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="8" cy="16" r="1"/><circle cx="16" cy="16" r="1"/></svg><h3>Play every bet</h3><p>Pass, come, odds, place, hardways, props and crapless, at a realistic table.</p></div>
+      <div class="fcard"><svg viewBox="0 0 24 24"><path d="M4 5h11a3 3 0 0 1 3 3v11H7a3 3 0 0 1-3-3z"/><path d="M8 9h6M8 13h6"/></svg><h3>Learn</h3><p>27 short lessons on the real table, with practice chips.</p></div>
+      <div class="fcard"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><h3>Coach</h3><p>Pick a strategy and get the next move, or let it place the bets.</p></div>
+      <div class="fcard"><svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M5 20V12M10 20V6M15 20V10M20 20V4"/></svg><h3>Simulate</h3><p>Run a strategy over thousands of sessions and see the real spread.</p></div>
+    </div>
+  </section>
+
+  <section class="rv">
+    <h2>See it in action</h2>
+    <p class="sub">Screenshots from the game itself.</p>
+    <div class="phones four">
+      <figure><img src="assets/shot-play.jpg" alt="Frontline Winner craps table with a point of 6, Pass Line with odds, place bets and a come bet with odds" width="600" height="1304" loading="lazy"><figcaption>Every bet on a realistic table.</figcaption></figure>
+      <figure><img src="assets/shot-learn.jpg" alt="Frontline Winner Learn Craps lesson list with 27 short lessons" width="600" height="1304" loading="lazy"><figcaption>27 short lessons, one idea at a time.</figcaption></figure>
+      <figure><img src="assets/shot-coach.jpg" alt="Frontline Winner coach screen with the Pass Line plus Max Odds strategy" width="600" height="1304" loading="lazy"><figcaption>Pick a strategy and ask for the next move.</figcaption></figure>
+      <figure><img src="assets/shot-sim.jpg" alt="Frontline Winner simulator results for 1,000 sessions with a bankroll chart and result distribution" width="600" height="1304" loading="lazy"><figcaption>1,000 simulated sessions, results and charts.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="rv">
+    <h2>Practice only</h2>
+    <div class="fair">
+      <p>No real money can be bet or won. Chips have no cash value, there are no payouts, and there are no prizes. The simulator gives everyone one free run a week; Pro unlocks unlimited runs.</p>
+      <p>For adults 18+. If gambling is a problem for you or someone you know, call 1-800-GAMBLER.</p>
+    </div>
+  </section>
+
+  <section class="rv">
+    <h2>Questions</h2>
+    <details><summary>Can I win or lose real money?</summary><p>No. Chips have no cash value, there is no real-money gambling, and there is no way to win prizes. It is a practice game.</p></details>
+    <details><summary>Is it free?</summary><p>The game is free with a banner ad and a short video before a rebuy. One-time purchases remove ads (Remove Ads), or remove ads and unlock unlimited simulator runs (Pro). The simulator gives everyone one free run a week.</p></details>
+    <details><summary>Who is it for?</summary><p>Adults 18 and over who want to learn craps or test strategies.</p></details>
+    <details><summary>Where is my progress saved?</summary><p>On your device. There is no account to create. See the <a href="privacy.html">Privacy Policy</a>.</p></details>
+  </section>
+
+  <section class="rv cta">
+    <img class="feature" src="assets/feature-graphic-1024x500.jpg" alt="Frontline Winner – craps practice and simulator" width="1024" height="500" loading="lazy">
+    <div class="btns"><span class="btn btn-soon">Coming soon to iPhone and Android</span> <a class="btn btn-alt" href="support.html">Support</a></div>
+  </section>
+</main>
+
+<footer>
+  <p>Roboschnoz Gaming &middot; <a href="mailto:roboschozgaming@gmail.com">roboschozgaming@gmail.com</a></p>
+  <p><a href="../">Roboschnoz Gaming home</a> &middot; <a href="privacy.html">Privacy</a> &middot; <a href="support.html">Support</a></p>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12});
+    els.forEach(function(el){io.observe(el);});
+  }else{els.forEach(function(el){el.classList.add('in');});}
+})();
+</script>
+</body>
+</html>
